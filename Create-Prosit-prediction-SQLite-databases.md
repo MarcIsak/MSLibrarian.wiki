@@ -24,7 +24,7 @@ specified above as arguments. We save the function output containing meta data f
 
 <details>
   <summary>Click to see function output!</summary>
-  `[1] "Load FASTA..."
+[1] "Load FASTA..."
 [1] "Importing FASTA database: D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta..."
 [1] "Database contains: 5058 proteins..."
 [1] "Adding protein data to slot: Proteins of the MSLibrarian object..."
@@ -60,5 +60,5 @@ specified above as arguments. We save the function output containing meta data f
 [1] "writing: drosophila_melanogaster_digest_ce37.csv"
 [1] "writing: drosophila_melanogaster_digest_ce38.csv"
 [1] "writing: drosophila_melanogaster_digest_ce39.csv"
-[1] "writing: drosophila_melanogaster_digest_ce40.csv"`
+[1] "writing: drosophila_melanogaster_digest_ce40.csv"
 </details>
