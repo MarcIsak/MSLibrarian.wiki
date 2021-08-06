@@ -69,6 +69,6 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 
 Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and navigate to 
 
-![prosit_input](https://user-images.githubusercontent.com/47174270/128513057-49df1f46-39a5-440f-ae08-3c67974ed85d.png)
+![prosit_input](https://user-images.githubusercontent.com/47174270/128513196-7786d814-e75c-491c-8fae-d266797a3b59.png)
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128511814-1b8a8655-21a4-4fd8-bc2b-9a205141c58b.png)
