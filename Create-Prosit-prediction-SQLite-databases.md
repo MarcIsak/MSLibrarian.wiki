@@ -84,7 +84,7 @@ uploading is complete, click on the **Next** tab
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128517603-5078426d-f480-4348-81e3-e5c9ce437825.png)
 
 Under **Model** choose _Prosit_2020_intensity_hcd_ as  intensity prediction model (or choose _Prosit_2020_cid_ if your instrument
-method used CID for fragmentation). For iRT prediction model select _Prosit_2019_irt_.
+method used CID for fragmentation). For iRT prediction model select _Prosit_2019_irt_ and then click **NEXT**.
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128564487-5f363dc9-78e9-4ed5-ac60-313fb60ea69b.png)
 
