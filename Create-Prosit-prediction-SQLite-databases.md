@@ -19,7 +19,7 @@ To create a SQLite database, we begin by defining some parameters:
 To create input files for the Prosit prediction server, we use the function `MSLibrarian::make.prosit.csv()` and add the parameters 
 specified above as arguments:
 
-`library(MSLibrarian)`
+`library(MSLibrarian)`\
 `mouseDb = make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
 
 
