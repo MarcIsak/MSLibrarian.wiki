@@ -95,4 +95,7 @@ is incompatible with MSLibrarian.
 
 To submit a job to the prediction server, click on the **SUBMIT**-button
 
+A Task ID for the submitted job will be shown in the next window. Copy the Task ID and then open the _task_id.txt_ file located in
+the folder with Prosit input files (D:/Data_PROSIT/Input/Fruitfly/210806/task_id.txt). Next to the name of the submitted Prosit input csv file, paste and replace the NA value with the Task ID that you copied.
+
 
