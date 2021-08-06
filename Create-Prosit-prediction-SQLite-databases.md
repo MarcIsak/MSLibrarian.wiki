@@ -24,6 +24,7 @@ specified above as arguments. We save the function output containing meta data f
 
 <details>
   <summary>Click to see function output!</summary>
+
 [1] "Load FASTA..."\
 [1] "Importing FASTA database: D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta..."\
 [1] "Database contains: 5058 proteins..."\
