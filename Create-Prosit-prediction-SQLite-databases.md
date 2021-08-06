@@ -67,6 +67,6 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 
 # Upload prosit input files to prediction server
 
-Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and 
+Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and navigate to 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128511814-1b8a8655-21a4-4fd8-bc2b-9a205141c58b.png)
