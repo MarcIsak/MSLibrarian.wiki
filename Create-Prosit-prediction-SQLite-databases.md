@@ -61,5 +61,5 @@ specified above as arguments. We save the function output containing meta data f
 [1] "writing: drosophila_melanogaster_digest_ce37.csv"\
 [1] "writing: drosophila_melanogaster_digest_ce38.csv"\
 [1] "writing: drosophila_melanogaster_digest_ce39.csv"\
-[1] "writing: drosophila_melanogaster_digest_ce40.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce40.csv"
 </details>
