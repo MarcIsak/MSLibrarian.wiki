@@ -12,16 +12,11 @@ To create a SQLite database, we begin by defining some parameters:
 `chargeRange = c(2,3) # Allowed precursor charges. DO NOT CHANGE THIS!`\
 `ceRange = c(20,40) # Set the range of Prosit collision energies for which fragment ion intensities will be predicted`\
 `prefix = drosophila_melanogaster # Prefix of input CSV files to be uploaded to the Prosit online tool.`\
-`outputFolder = "D:/Data_PROSIT/Input/Mouse/210710/" # Path to folder where Prosit input files will be added.`\
+`outputFolder = "D:/Data_PROSIT/Input/Mouse/210710/" # Path to folder where Prosit input files will be added.`
 
 
 To create input files for the Prosit prediction server, we can start by defining some parameters 
 
-`mouseDb = make.prosit.csv(fasta = fasta,`\
-`                          chargeRange = chargeRange,`\   
-`                          ceRange = ceRange,`\ 
-`                          prefix = prefix,`\ 
-`                          outputFolder = outputFolder,`\
-`                          threads = 8)`
+`mouseDb = make.prosit.csv(fasta = fasta,chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder, threads = 8)`
 
 
