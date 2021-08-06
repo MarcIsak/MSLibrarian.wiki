@@ -65,4 +65,8 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 [1]"Saving SQLite metadata to:D:/Data_PROSIT/Input/Fruitfly/210806//drosophila_melanogaster_metadata.RData"
 </details>
 
+# Upload prosit input files to prediction server
+
+Go to the Prosit prediction server <https://www.proteomicsdb.org/prosit/>
+
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128511814-1b8a8655-21a4-4fd8-bc2b-9a205141c58b.png)
