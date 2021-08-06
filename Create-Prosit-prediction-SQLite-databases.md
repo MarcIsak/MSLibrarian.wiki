@@ -8,7 +8,7 @@ To create a SQLite database, we begin by defining some parameters:
 
 `fasta = "D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta"`\
 `chargeRange = c(2,3) # Allowed precursor charges. DO NOT CHANGE THIS!`\
-`ceRange = c(20,40)` # Set the range of Prosit collision energies for which fragment ion intensities will be predicted`\
+`ceRange = c(20,40) # Set the range of Prosit collision energies for which fragment ion intensities will be predicted`\
 `prefix = drosophila_melanogaster # Prefix of input CSV files to be uploaded to the Prosit online tool.`\
 
 # Make Prosit input files (*.csv) for upload to the Prosit server
