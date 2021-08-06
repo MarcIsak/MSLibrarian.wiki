@@ -88,3 +88,5 @@ method used CID for fragmentation). For iRT prediction model select _Prosit_2019
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128564487-5f363dc9-78e9-4ed5-ac60-313fb60ea69b.png)
 
+Under TASK ID choose the format **Generic text (Spectronaut compatible)** format. Do not choose the **MSP**-format as it 
+is incompatible with MSLibrarian.
