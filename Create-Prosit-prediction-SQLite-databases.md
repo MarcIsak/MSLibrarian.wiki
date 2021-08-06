@@ -72,7 +72,7 @@ Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click o
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128513196-7786d814-e75c-491c-8fae-d266797a3b59.png)
 
-Then 
+Then click on the blue upload button and navigate to the folder where the input files were added: `D:/Data_PROSIT/Input/Fruitfly/210806/`  
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128514376-0aed63dc-8ed9-467e-9d74-20305d562d72.png)
 
