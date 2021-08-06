@@ -17,7 +17,7 @@ To create a SQLite database, we begin by defining some parameters:
 ## Create Prosit input files 
 
 To create input files for the Prosit prediction server, we use the function `MSLibrarian::make.prosit.csv()` and add the parameters 
-specified above as arguments:
+specified above as arguments. We save the function output containing meta data for the latter SQLite database build into variable `fruitflyDb` 
 
 `library(MSLibrarian)`\
 `fruitflyDb = make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
