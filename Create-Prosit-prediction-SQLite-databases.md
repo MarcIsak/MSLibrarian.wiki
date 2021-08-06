@@ -68,8 +68,10 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 # Upload prosit input files to prediction server
 
 Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click on the **PREDICT** tab and then select the
-**SPECTRAL LIBRARY** tab
+**SPECTRAL LIBRARY** tab. 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128513196-7786d814-e75c-491c-8fae-d266797a3b59.png)
+
+Then 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128511814-1b8a8655-21a4-4fd8-bc2b-9a205141c58b.png)
