@@ -74,4 +74,6 @@ Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click o
 
 Then 
 
+![prosit_input](https://user-images.githubusercontent.com/47174270/128514376-0aed63dc-8ed9-467e-9d74-20305d562d72.png)
+
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128511814-1b8a8655-21a4-4fd8-bc2b-9a205141c58b.png)
