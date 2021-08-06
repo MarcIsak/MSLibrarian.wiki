@@ -23,7 +23,7 @@ specified above as arguments. We save the function output containing meta data f
 `fruitflyDb = make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
 
 <details>
-  <summary>Click to see function output!</summary>
+  <summary>Click to see the function output log!</summary>
 
 [1] "Load FASTA..."\
 [1] "Importing FASTA database: D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta..."\
