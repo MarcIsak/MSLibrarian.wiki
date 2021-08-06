@@ -20,7 +20,7 @@ To create input files for the Prosit prediction server, we run the function `MSL
 as arguments. Apart from the Prosit input files, a RData file is added to the output folder with metadata for the SQLite database to be created.
 
 `library(MSLibrarian)`\
-make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
+`make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
 
 <details>
   <summary>Click to see the function output log!</summary>
