@@ -12,7 +12,7 @@ To create a SQLite database, we begin by defining some parameters:
 
 To create input files for the Prosit prediction server, we can start by defining some parameters 
 
-`mouseDb = make.prosit.csv(fasta = "absolute/path/to/your/fasta/file.fasta",  
+`mouseDb = make.prosit.csv(fasta = "absolute/path/to/your/fasta/file.fasta",`  
   
                 chargeRange = c(2,3), # Do not change this range  
 
