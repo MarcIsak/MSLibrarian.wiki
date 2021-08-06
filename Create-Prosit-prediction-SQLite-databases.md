@@ -20,7 +20,6 @@ To create input files for the Prosit prediction server, we use the function `MSL
 specified above as arguments:
 
 `library(MSLibrarian)
-
 mouseDb = make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
 
-
+`
