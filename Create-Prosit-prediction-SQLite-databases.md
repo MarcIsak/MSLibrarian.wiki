@@ -24,41 +24,41 @@ specified above as arguments. We save the function output containing meta data f
 
 <details>
   <summary>Click to see function output!</summary>
-[1] "Load FASTA..."
-[1] "Importing FASTA database: D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta..."
-[1] "Database contains: 5058 proteins..."
-[1] "Adding protein data to slot: Proteins of the MSLibrarian object..."
-[1] "Assuming all Cysteines are Carbamidomethylated"
-[1] "In-silico digestion of proteins into peptides using trypsin"
-[1] "Calculating masses..."
-[1] "Done!"
-[1] "Filter peptides..."
-[1] "Finding duplicated peptides..."
-[1] "Creating precursor data..."
-[1] "Removing duplicated sequences..."
-[1] "Calculating m/z values..."
-[1] "Number of unique precursors: 200100"
-[1] "Number of unique predictable precursors within M/Z range (0 - Inf): 200100"
-[1] "Preparing for writing files..."
-[1] "writing: drosophila_melanogaster_digest_ce20.csv"
-[1] "writing: drosophila_melanogaster_digest_ce21.csv"
-[1] "writing: drosophila_melanogaster_digest_ce22.csv"
-[1] "writing: drosophila_melanogaster_digest_ce23.csv"
-[1] "writing: drosophila_melanogaster_digest_ce24.csv"
-[1] "writing: drosophila_melanogaster_digest_ce25.csv"
-[1] "writing: drosophila_melanogaster_digest_ce26.csv"
-[1] "writing: drosophila_melanogaster_digest_ce27.csv"
-[1] "writing: drosophila_melanogaster_digest_ce28.csv"
-[1] "writing: drosophila_melanogaster_digest_ce29.csv"
-[1] "writing: drosophila_melanogaster_digest_ce30.csv"
-[1] "writing: drosophila_melanogaster_digest_ce31.csv"
-[1] "writing: drosophila_melanogaster_digest_ce32.csv"
-[1] "writing: drosophila_melanogaster_digest_ce33.csv"
-[1] "writing: drosophila_melanogaster_digest_ce34.csv"
-[1] "writing: drosophila_melanogaster_digest_ce35.csv"
-[1] "writing: drosophila_melanogaster_digest_ce36.csv"
-[1] "writing: drosophila_melanogaster_digest_ce37.csv"
-[1] "writing: drosophila_melanogaster_digest_ce38.csv"
-[1] "writing: drosophila_melanogaster_digest_ce39.csv"
-[1] "writing: drosophila_melanogaster_digest_ce40.csv"
+[1] "Load FASTA..."\
+[1] "Importing FASTA database: D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta..."\
+[1] "Database contains: 5058 proteins..."\
+[1] "Adding protein data to slot: Proteins of the MSLibrarian object..."\
+[1] "Assuming all Cysteines are Carbamidomethylated"\
+[1] "In-silico digestion of proteins into peptides using trypsin"\
+[1] "Calculating masses..."\
+[1] "Done!"\
+[1] "Filter peptides..."\
+[1] "Finding duplicated peptides..."\
+[1] "Creating precursor data..."\
+[1] "Removing duplicated sequences..."\
+[1] "Calculating m/z values..."\
+[1] "Number of unique precursors: 200100"\
+[1] "Number of unique predictable precursors within M/Z range (0 - Inf): 200100"\
+[1] "Preparing for writing files..."\
+[1] "writing: drosophila_melanogaster_digest_ce20.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce21.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce22.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce23.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce24.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce25.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce26.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce27.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce28.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce29.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce30.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce31.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce32.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce33.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce34.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce35.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce36.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce37.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce38.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce39.csv"\
+[1] "writing: drosophila_melanogaster_digest_ce40.csv"\
 </details>
