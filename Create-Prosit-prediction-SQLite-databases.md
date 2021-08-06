@@ -80,3 +80,5 @@ Then click on the blue upload button and navigate to the folder where the input 
 
 Select the first Prosit input file (**drosophila_melanogaster_digest_ce20.csv**) and click **Open** to upload it. 
 
+![prosit_input](https://user-images.githubusercontent.com/47174270/128517603-5078426d-f480-4348-81e3-e5c9ce437825.png)
+
