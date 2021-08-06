@@ -6,7 +6,7 @@ In this wiki, we will go through the necessary steps to create our very own Pros
 
 To create a SQLite database, we begin by defining some parameters:
 
-`fasta = "D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot-reviewed_yes+AND+organism__Drosophila+melanogaster+[7227]_.fasta"`
+`fasta = "D:/Databases/Uniprot_Swissprot_FruitFly_210806/uniprot_swissprot_drosophila_melanogaster_210806.fasta"`
 
 # Make Prosit input files (*.csv) for upload to the Prosit server
 
