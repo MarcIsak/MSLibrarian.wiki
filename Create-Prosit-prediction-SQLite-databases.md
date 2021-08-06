@@ -14,12 +14,9 @@ To create input files for the Prosit prediction server, we can start by defining
 
 `mouseDb = make.prosit.csv(fasta = "absolute/path/to/your/fasta/file.fasta",  
                            chargeRange = c(2,3),   
-  
-                 
-
-                ceRange = c(20,40), 
-                prefix = "mouse_210710", 
-                outputFolder = "D:/Data_PROSIT/Input/Mouse/210710/",
-                threads = 8)
+                           ceRange = c(20,40), 
+                           prefix = "mouse_210710", 
+                           outputFolder = "D:/Data_PROSIT/Input/Mouse/210710/",
+                           threads = 8)
 `
 
