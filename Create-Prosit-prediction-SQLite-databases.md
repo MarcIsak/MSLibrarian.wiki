@@ -22,4 +22,12 @@ specified above as arguments. We save the function output containing meta data f
 `library(MSLibrarian)`\
 `fruitflyDb = make.prosit.csv(fasta = fasta, chargeRange = chargeRange, ceRange = ceRange, prefix = prefix, outputFolder = outputFolder)`
 
-
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
