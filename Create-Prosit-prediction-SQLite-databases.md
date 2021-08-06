@@ -1,6 +1,6 @@
 # Background
 
-In this wiki, we will go through the necessary steps to create our very own Prosit prediction SQLite database. As a demonstration, we will create a SQLite database for the the entire reviewed proteome of Drosophila Melanogaster (Fruit fly) downloaded as a FASTA from Uniprot/Swissprot. 
+In this wiki, we will go through the necessary steps to create our very own Prosit prediction SQLite database. As a demonstration, we will create a SQLite database for the the entire reviewed proteome of _Drosophila Melanogaster_ (Fruit fly) downloaded as a FASTA from Uniprot/Swissprot. 
 
 # Make Prosit input files (*.csv) for upload to the Prosit server
 
