@@ -14,6 +14,7 @@ To create a SQLite database, we begin by defining some parameters:
 `prefix = drosophila_melanogaster # Prefix of input CSV files to be uploaded to the Prosit online tool.`\
 `outputFolder = "D:/Data_PROSIT/Input/Mouse/210710/" # Path to folder where Prosit input files will be added.`
 
+## Create Prosit input files 
 
 To create input files for the Prosit prediction server, we can start by defining some parameters 
 
