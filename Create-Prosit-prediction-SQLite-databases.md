@@ -103,3 +103,7 @@ the folder with Prosit input files (D:/Data_PROSIT/Input/Fruitfly/210806/task_id
 ![image](https://user-images.githubusercontent.com/47174270/128567305-e900e390-1212-444c-a8af-a5af24d6bffc.png)
 
 Repeat the steps above to submit the remaining 20 Prosit input CSV (drosophila_melanogaster_digest_ce21.csv, _22.csv, ...,_40.csv).  
+
+# Create a Prosit prediction SQLite database
+
+
