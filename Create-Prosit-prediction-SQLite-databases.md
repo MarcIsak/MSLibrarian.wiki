@@ -127,7 +127,7 @@ will define some parameters:
 `task_id = "D:/Data_PROSIT/Input/Fruitfly/210806/task_id.txt" # absolute path to the Task ID file`\
 `sqlite = "drosophila_melanogaster_prosit_hcd_intensity_2020_irt_2019.sqlite # Preferred name of the SQLite database"`\
 
-Then we run the following function to create the SQLite database: 
+Then we run the following MSLibrarian function to create the SQLite database: 
 
 `make.prediction.db(prediction_folder = prediction_folder,
                    task_id = task_id,
