@@ -5,7 +5,7 @@ In this wiki, we will go through the necessary steps to create our very own Pros
 # Make Prosit input files (*.csv) for upload to the Prosit server
 
 <details>
-  <summary>Click to see the function output log!</summary>
+  <summary>Click to expand!</summary>
 
 ## Preparations 
 
@@ -72,6 +72,9 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 
 # Upload prosit input files to prediction server
 
+<details>
+  <summary>Click to expand!</summary>
+
 Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click on the **PREDICT** tab and then select the
 **SPECTRAL LIBRARY** tab. After reading through the information under Settings, click on the **NEXT** tab. 
 
@@ -122,6 +125,8 @@ on the **STATUS** tab in the top right corner and paste the Task ID of the last 
 If the job is completed, there should be a message on the next page saying: Your files are ready! (NB! Do not click the **DOWNLOAD** button) If this is the case, all previous jobs should be completed and the SQLite database can be built without any problems.  
 
 ![image](https://user-images.githubusercontent.com/47174270/128629846-62d61126-634c-46d6-962c-73964401f06e.png)
+
+</details>
 
 # Create a Prosit prediction SQLite database
 
