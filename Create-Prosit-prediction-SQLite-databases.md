@@ -4,6 +4,9 @@ In this wiki, we will go through the necessary steps to create our very own Pros
 
 # Make Prosit input files (*.csv) for upload to the Prosit server
 
+<details>
+  <summary>Click to see the function output log!</summary>
+
 ## Preparations 
 
 To create a SQLite database, we begin by defining some parameters:
@@ -65,6 +68,7 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 [1]"Saving SQLite metadata to:D:/Data_PROSIT/Input/Fruitfly/210806//drosophila_melanogaster_metadata.RData"
 </details>
 
+</details>
 # Upload prosit input files to prediction server
 
 Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click on the **PREDICT** tab and then select the
