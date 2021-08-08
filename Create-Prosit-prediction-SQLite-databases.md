@@ -105,7 +105,7 @@ the folder with Prosit input files (D:/Data_PROSIT/Input/Fruitfly/210806/task_id
 Repeat the steps above to submit the remaining 20 Prosit input CSV (drosophila_melanogaster_digest_ce21.csv, _22.csv, ...,_40.csv). Thus, 
 the Task ID text file (task_id.txt) should look similar to the example below once all jobs have been submitted to the prediction server. 
 
-
+![prosit_input](https://user-images.githubusercontent.com/47174270/128629358-5f250009-659a-47bf-9b2a-c31015e9225a.png)
 
 # Create a Prosit prediction SQLite database
 
