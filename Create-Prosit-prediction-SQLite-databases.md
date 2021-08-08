@@ -114,12 +114,23 @@ to be sure that all predictions are made, it is recommended to wait 2 days befor
 the Task ID of the last submitted job may be checked on the Prosit website (<https://www.proteomicsdb.org/prosit/>). To do this, click
 on the **STATUS** tab in the top right corner and paste the Task ID of the last submitted job. 
 
-If the job is completed, there should be a message on the next page saying: Your files are ready! If this is the case, all previous jobs should be completed and the SQLite database can be built without any problems. 
+If the job is completed, there should be a message on the next page saying: Your files are ready! (NB! Do not click the **DOWNLOAD** button) If this is the case, all previous jobs should be completed and the SQLite database can be built without any problems.  
 
 ![image](https://user-images.githubusercontent.com/47174270/128629846-62d61126-634c-46d6-962c-73964401f06e.png)
 
 # Create a Prosit prediction SQLite database
 
-Once all predictions are completed, 
+Once all submitted prediction jobs are completed, it is possible to create the prediction SQLite database. First, we
+will define some parameters: 
+
+`prediction_folder = "D:/Data_PROSIT/Libraries/Fruitfly/210806/" # The SQLite subfolder with the SQLite database (*.sqlite) will be added to this folder`\
+`task_id = "D:/Data_PROSIT/Input/Fruitfly/210806/task_id.txt" # absolute path to the Task ID file`\
+`sqlite = "drosophila_melanogaster_prosit_hcd_intensity_2020_irt_2019.sqlite # Preferred name of the SQLite database"`\
+
+Then we run the following function to create the SQLite database: 
+
+
+
+
 
 
