@@ -1,6 +1,6 @@
 # Background
 
-In this wiki, we will go through the necessary steps to create our very own Prosit prediction SQLite database. These databases can be used to quickly create Prosit-predicted spectral libraries in MSLibrarian without having to submit jobs to a prediction server every time. As a demonstration, we will create a SQLite database for the the entire reviewed proteome of _Drosophila Melanogaster_ (Fruit fly) that has been downloaded as a FASTA from Uniprot/Swissprot. 
+In this wiki, we will go through the necessary steps to create our very own Prosit prediction SQLite database. These databases can be used to quickly create Prosit-predicted spectral libraries in MSLibrarian without having to submit jobs to a prediction server every time, or bother installing Prosit locally on a machine with a CUDA-enabled Graphics card. As a demonstration, we will create a SQLite database for the the entire reviewed proteome of _Drosophila Melanogaster_ (Fruit fly) that has been downloaded as a FASTA from Uniprot/Swissprot. 
 
 # Make Prosit input files (*.csv) for upload to the Prosit server
 
