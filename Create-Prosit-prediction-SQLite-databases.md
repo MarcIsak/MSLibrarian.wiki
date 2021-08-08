@@ -114,6 +114,10 @@ to be sure that all predictions are made, it is recommended to wait 2 days befor
 the Task ID of the last submitted job may be checked on the Prosit website (<https://www.proteomicsdb.org/prosit/>). To do this, click
 on the **STATUS** tab in the top right corner and paste the Task ID of the last submitted job. 
 
+If the job is completed, there should be a message on the next page saying: Your files are ready! If this is the case, all previous jobs should be completed and the SQLite database can be built without any problems. 
+
+![image](https://user-images.githubusercontent.com/47174270/128629846-62d61126-634c-46d6-962c-73964401f06e.png)
+
 # Create a Prosit prediction SQLite database
 
 Once all predictions are completed, 
