@@ -69,6 +69,7 @@ as arguments. Apart from the Prosit input files, a RData file is added to the ou
 </details>
 
 </details>
+
 # Upload prosit input files to prediction server
 
 Go to the Prosit online tool: <https://www.proteomicsdb.org/prosit/> and click on the **PREDICT** tab and then select the
