@@ -112,7 +112,7 @@ Save the _task_id.txt_ file.
 The prediction of spectral libraries for entire proteomes may take between 1 to 2 days to complete. In order
 to be sure that all predictions are made, it is recommended to wait 2 days before continuing building the SQLite database. Alternatively, 
 the Task ID of the last submitted job may be checked on the Prosit website (<https://www.proteomicsdb.org/prosit/>). To do this, click
-on the *STATUS*
+on the **STATUS** tab in the top right corner and paste the Task ID of the last submitted job. 
 
 # Create a Prosit prediction SQLite database
 
