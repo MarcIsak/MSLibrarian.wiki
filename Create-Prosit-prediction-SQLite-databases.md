@@ -130,6 +130,9 @@ If the job is completed, there should be a message on the next page saying: Your
 
 # Create a Prosit prediction SQLite database
 
+<details>
+  <summary>Click to expand!</summary>
+
 Once all submitted prediction jobs are completed, it is possible to create the prediction SQLite database. First, we
 will define some parameters: 
 
@@ -143,6 +146,7 @@ Then we run the following MSLibrarian function to create the SQLite database:
                    task_id = task_id,
                    sqlite = sqlite)`
 
+</details>
 
 
 
