@@ -129,7 +129,9 @@ will define some parameters:
 
 Then we run the following function to create the SQLite database: 
 
-
+`make.prediction.db(prediction_folder = prediction_folder,
+                   task_id = task_id,
+                   sqlite = sqlite)`
 
 
 
