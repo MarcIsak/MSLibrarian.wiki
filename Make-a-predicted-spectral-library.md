@@ -21,4 +21,6 @@ First we start by finding the paths to the DIA runs.
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_080.raw"\
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_085.raw"
 
-In the second step, we define the protein sequence FASTA file to use. 
+In the second step, we define the protein sequence FASTA file to use:
+
+`fasta = ""` 
