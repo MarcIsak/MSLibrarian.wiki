@@ -23,7 +23,7 @@ First we start by finding the paths to the DIA runs.
 
 In the second step, we define some parameters to use for the first function:
 
-`projectFolder = "D:/demo_mslibr_yeast" # Project folder to save all MSLibrarian outputs into`\ 
+`projectFolder = "D:/demo_mslibr_yeast" # Project folder to save all MSLibrarian outputs into`\
 `fasta = "D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta # Path to protein sequence FASTA"`\
 `searchEngine = "msfragger # Database search engine to use (default = "comet")`\
 `irt = "biognosys_irt # "Use Biognosys iRT values as RT scale. If argument is not provided, retention times will be in seconds."`  
