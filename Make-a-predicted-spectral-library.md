@@ -27,3 +27,9 @@ In the second step, we define the protein sequence FASTA file to use:
 `fasta = "D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta"`\
 `searchEngine = "msfragger"`\
 `irt = "biognosys_irt"`
+
+`create.calibration.lib(projectFolder = projectFolder,`\
+                       ´fasta = fasta,`\
+                       ´diaFiles = diaFiles,`\
+                       ´searchEngine = searchEngine,`\
+                       ´irt = irt)`
