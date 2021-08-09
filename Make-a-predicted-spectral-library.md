@@ -6,7 +6,7 @@ In this wiki, we will use MSLibrarian to create a predicted spectral library. Fo
 
 In this Wiki, we will demonstrate how to create a Calibration Library in MSLibrarian. This library will be used to extract predicted fragment ion intensities and calibrate iRT predictions. In this way, a predicted spectral library that reflects the experimental setting can be created.
 
-Preparations
+## Preparations
 
 First we start by finding the paths to the DIA runs. 
 
@@ -21,11 +21,11 @@ First we start by finding the paths to the DIA runs.
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_080.raw"\
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_085.raw"
 
-In the second step, we define the protein sequence FASTA file to use:
+In the second step, we define some parameters to use for the first function:
 
-`projectFolder = "D:/demo_mslibr_yeast"`\
-`fasta = "D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta"`\
-`searchEngine = "msfragger"`\
-`irt = "biognosys_irt"`
+`projectFolder = "D:/demo_mslibr_yeast" # Project folder to save all MSLibrarian outputs into`\ 
+`fasta = "D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta # Path to protein sequence FASTA"`\
+`searchEngine = "msfragger # Database search engine to use (default = "comet")`\
+`irt = "biognosys_irt # "Use Biognosys iRT values as RT scale. If argument is not provided, retention times will be in seconds."`  
 
 `create.calibration.lib(projectFolder = projectFolder, fasta = fasta, diaFiles = diaFiles, searchEngine = searchEngine, irt = irt)`
