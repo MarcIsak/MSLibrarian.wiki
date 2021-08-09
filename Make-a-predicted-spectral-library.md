@@ -17,7 +17,7 @@ First we start by finding the paths to the DIA runs.
 
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_306.raw"\
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_307.raw"\
-"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_308.raw" \ 
-"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_079.raw" \
-"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_080.raw" \
+"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_308.raw"\
+"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_079.raw"\
+"Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_080.raw"\
 "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_085.raw"
