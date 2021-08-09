@@ -29,7 +29,7 @@ In the second step, we define the protein sequence FASTA file to use:
 `irt = "biognosys_irt"`
 
 `create.calibration.lib(projectFolder = projectFolder,`\
-                       ´fasta = fasta,`\
+´                       fasta = fasta,`\
                        ´diaFiles = diaFiles,`\
                        ´searchEngine = searchEngine,`\
                        ´irt = irt)`
