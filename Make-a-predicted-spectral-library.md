@@ -31,6 +31,8 @@ In the second step, we define some parameters to use for the first function:
 `searchEngine = "msfragger # Database search engine to use (default = "comet")`\
 `irt = "biognosys_irt # "Use Biognosys iRT values as RT scale. If argument is not provided, retention times will be in seconds."`  
 
+## Run _create.calibration.lib()
+
 To create the Calibration Library, we run the following MSLibrarian function:
 
 `create.calibration.lib(projectFolder = projectFolder, fasta = fasta, diaFiles = diaFiles, searchEngine = searchEngine, irt = irt)`
