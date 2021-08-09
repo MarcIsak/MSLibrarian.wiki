@@ -138,13 +138,16 @@ will define some parameters:
 
 `prediction_folder = "D:/Data_PROSIT/Libraries/Fruitfly/210806/" # The SQLite subfolder with the SQLite database (*.sqlite) will be added to this folder`\
 `task_id = "D:/Data_PROSIT/Input/Fruitfly/210806/task_id.txt" # absolute path to the Task ID file`\
-`sqlite = "drosophila_melanogaster_prosit_hcd_intensity_2020_irt_2019.sqlite # Preferred name of the SQLite database"`\
+`sqlite = "drosophila_melanogaster_prosit_hcd_intensity_2020_irt_2019.sqlite" # Preferred name of the SQLite database"`\
 
 Then we run the following MSLibrarian function to create the SQLite database: 
 
 `make.prediction.db(prediction_folder = prediction_folder,
                    task_id = task_id,
                    sqlite = sqlite)`
+
+After completion, there should be a subfolder named SQLite in the specified `prediction_folder`. Inside the subfolder, the prediction SQLite database
+can be found ("drosophila_melanogaster_prosit_hcd_intensity_2020_irt_2019.sqlite")
 
 </details>
 
