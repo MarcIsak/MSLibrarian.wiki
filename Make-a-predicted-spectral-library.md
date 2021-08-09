@@ -2,13 +2,12 @@
 
 In this wiki, we will use MSLibrarian to create a predicted spectral library. For demonstration purposes, the spectral library will be created to analyse DIA runs Yeast samples (_Saccharomyces cerevisiae_). 
 
-## Create a Calibration library
+## Create a Calibration Library
 
+In this Wiki, we will demonstrate how to create a Calibration Library in MSLibrarian. This library will be used to extract fragment ion intensities and calibrate iRT predictions. In this way, a predicted spectral library that reflects the experimental setting can be created.
 
-In this Wiki, we will demonstrate how to create a Calibration Library in MSLibrarian. A Calibration Library can be used to extract 
-
-
+First we start by finding the paths to the DIA runs. 
 
 `diaFolder = "Y:/imp_bioms/CK/mslibr_test/YeastDIA/"  # The folder with DIA MS files in RAW format`
-`diaFiles = list.files(diaFolder, pattern = ".raw$", full.names = T) # Extracts the paths to all raw files in the folder.`
+`diaFiles = list.files(diaFolder, pattern = ".raw$", full.names = T) # Extracts the full paths to all raw files in the folder.`
 `diaFiles # prints the file names.`
