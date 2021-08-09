@@ -28,8 +28,4 @@ In the second step, we define the protein sequence FASTA file to use:
 `searchEngine = "msfragger"`\
 `irt = "biognosys_irt"`
 
-`create.calibration.lib(projectFolder = projectFolder,`\
-`                       fasta = fasta,`\
-`                       diaFiles = diaFiles,`\
-                       ´searchEngine = searchEngine,`\
-                       ´irt = irt)`
+`create.calibration.lib(projectFolder = projectFolder, fasta = fasta, diaFiles = diaFiles, searchEngine = searchEngine, irt = irt)`
