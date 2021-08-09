@@ -4,6 +4,9 @@ In this wiki, we will use MSLibrarian to create a predicted spectral library. Fo
 
 # Create a Calibration Library
 
+<details>
+  <summary>Click to expand!</summary>
+
 In this Wiki, we will demonstrate how to create a Calibration Library in MSLibrarian. This library will be used to extract predicted fragment ion intensities and calibrate iRT predictions. In this way, a predicted spectral library that reflects the experimental setting can be created.
 
 ## Preparations
@@ -34,3 +37,5 @@ To create the Calibration Library, we run the following MSLibrarian function:
 
 Once the the function execution has completed, there should be a Calibration Library in OpenSwath (*tsv) format, located in the Project folder that 
 you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv"
+
+</details>
