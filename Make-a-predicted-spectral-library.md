@@ -4,6 +4,7 @@ In this wiki, we will use MSLibrarian to create a predicted spectral library. Fo
 
 # Create a Calibration Library
 
+
 <details>
   <summary>Click to expand!</summary>
 
@@ -36,6 +37,6 @@ To create the Calibration Library, we run the following MSLibrarian function:
 `create.calibration.lib(projectFolder = projectFolder, fasta = fasta, diaFiles = diaFiles, searchEngine = searchEngine, irt = irt)`
 
 Once the the function execution has completed, there should be a Calibration Library in OpenSwath (*tsv) format, located in the Project folder that 
-you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv"
+you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv")
 
 </details>
