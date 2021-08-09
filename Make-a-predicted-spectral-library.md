@@ -23,4 +23,7 @@ First we start by finding the paths to the DIA runs.
 
 In the second step, we define the protein sequence FASTA file to use:
 
-`fasta = ""` 
+`projectFolder = "D:/demo_mslibr_yeast"`\
+`fasta = "D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta"`\
+`searchEngine = "msfragger"`\
+`irt = "biognosys_irt"`
