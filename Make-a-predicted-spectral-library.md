@@ -11,5 +11,5 @@ Preparations
 First we start by finding the paths to the DIA runs. 
 
 `diaFolder = "Y:/imp_bioms/CK/mslibr_test/YeastDIA/"  # The folder with DIA MS files in RAW format`\
-`diaFiles = list.files(diaFolder, pattern = ".raw$", full.names = T) # Extracts the full paths to all raw files in the folder.`\
+`diaFiles = list.files(diaFolder, pattern = ".raw$", full.names = T) # Extracts the full paths to all raw files`\
 `diaFiles # prints the file names.`
