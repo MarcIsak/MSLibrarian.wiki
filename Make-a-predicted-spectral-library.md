@@ -13,3 +13,7 @@ First we start by finding the paths to the DIA runs.
 `diaFolder = "Y:/imp_bioms/CK/mslibr_test/YeastDIA/"  # The folder with DIA MS files in RAW format`\
 `diaFiles = list.files(diaFolder, pattern = ".raw$", full.names = T) # Extracts the full paths to all raw files`\
 `diaFiles # prints the file names.`
+
+[1] "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_306.raw" "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_307.raw"
+[3] "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2005_308.raw" "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_079.raw"
+[5] "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_080.raw" "Y:/imp_bioms/CK/mslibr_test/YeastDIA/CK_P2006_085.raw"
