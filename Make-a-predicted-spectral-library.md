@@ -61,6 +61,9 @@ To run comparisons between experimental spectra and predicted spectra, we run th
                          predictionDb = predictionDb,
                          rt = rt)`
 
+<details>
+  <summary>Click to expand!</summary>
+
 "Processing library: D:/demo_mslibr_yeast/library/calibration_lib.tsv"\
 "Library has indexed retention times (iRT)"\
 "Extracting precursor data..."\
@@ -117,6 +120,8 @@ To run comparisons between experimental spectra and predicted spectra, we run th
 "Writing processed Calibration Library to: D:/demo_mslibr_yeast/library/calibration_lib.RData"\
 "Creating results plot after comparisons of experimental vs. predicted spectra"\
 "Saving plot to:D:/demo_mslibr_yeast/library/calibration_lib.pdf"
+
+</details>
 
 
 
