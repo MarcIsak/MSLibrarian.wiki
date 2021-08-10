@@ -62,7 +62,7 @@ To run comparisons between experimental spectra and predicted spectra, we run th
                          rt = rt)`
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to see console output!</summary>
 
 "Processing library: D:/demo_mslibr_yeast/library/calibration_lib.tsv"\
 "Library has indexed retention times (iRT)"\
