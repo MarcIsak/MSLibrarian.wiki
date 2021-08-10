@@ -59,7 +59,7 @@ To run comparisons between experimental spectra and predicted spectra, we run th
 
 `process.calibration.lib(projectFolder = projectFolder,
                          predictionDb = predictionDb,
-                         rt = rt) # Should be read from some file that was created during create.calibration.lib()` 
+                         rt = rt)` 
  
 
 
