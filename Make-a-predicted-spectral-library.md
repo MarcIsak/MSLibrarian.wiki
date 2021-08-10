@@ -51,7 +51,7 @@ Once a Calibration Library has been created, it is possible to compare experimen
 Before comparing experimental spectra to predicted spectra, we need to specify some new parameters. 
 
 `predictionDb = "D:/Data_PROSIT/Libraries/Yeast/210710/SQLITE/yeast_prosit_hcd_intensity_2020_irt_2019.sqlite" # Path to Prosit prediction SQLite DB`\
-`rt = "iRT" # The type of retention time scale to use for the latter library building`\
+`rt = "iRT" # The type of retention time scale to use for the latter library building`
 
 ## Run _process.calibration.lib()_
 
