@@ -128,3 +128,7 @@ After executing the function, two more files can be found in the subfolder _libr
 * calibration_lib.pdf --> Plot showing the optimal collision energies, dot products and distributions for precursors of different lengths and charges 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128922243-aca65882-e48c-4bd2-8d19-52e0fae724ee.png)
+
+# Create the predicted spectral library
+
+Since the optimal collision energies have been determined for extracting predicted fragment ion intensities, we can build a predicted spectral library. All fragment ion intensities 
