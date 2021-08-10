@@ -59,8 +59,64 @@ To run comparisons between experimental spectra and predicted spectra, we run th
 
 `process.calibration.lib(projectFolder = projectFolder,
                          predictionDb = predictionDb,
-                         rt = rt)` 
- 
+                         rt = rt)`
+
+"Processing library: D:/demo_mslibr_yeast/library/calibration_lib.tsv"\
+"Library has indexed retention times (iRT)"\
+"Extracting precursor data..."\
+"Adding precursor data to the Calibration Library object..."\
+"Filtering precursors..."\
+"Number of precursors after filtering: 11788 ( 98.73% )"\
+"Adding precursor and MS/MS information to Spectrum2 objects..."\
+"Adding precursor data in the prediction database to Spectrum2 objects..."\
+"Precursors match..."\
+"Comparing experimental spectra and predicted spectra having  CE = 20"\
+44.89 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 21"\
+40.87 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 22"\
+44.05 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 23"\
+45.25 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 24"\
+45 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 25"\
+46.8 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 26"\
+46.78 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 27"\
+51.97 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 28"\
+43.29 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 29"\
+46.77 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 30"\
+50.45 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 31"\
+47.41 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 32"\
+46.22 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 33"\
+42.42 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 34"\
+41.42 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 35"\
+43.61 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 36"\
+44.17 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 37"\
+44.02 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 38"\
+43.73 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 39"\
+43.61 sec elapsed\
+"Comparing experimental spectra and predicted spectra having  CE = 40"\
+43.16 sec elapsed\
+"Adding spectral matching result to Calibration Library object, slot: Comparisons"\
+"Bin precursors based on a cutoff: 250"\
+"Writing processed Calibration Library to: D:/demo_mslibr_yeast/library/calibration_lib.RData"\
+"Creating results plot after comparisons of experimental vs. predicted spectra"\
+"Saving plot to:D:/demo_mslibr_yeast/library/calibration_lib.pdf"
 
 
 
