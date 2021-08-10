@@ -44,4 +44,23 @@ you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv")
 
 # Process the Calibration Library
 
-Once a Calibration Library has been created, it is possible to perform benchmarks against spectra predicted by Prosit at different collision energies. In this way, the optimal Prosit collision energies can be determined for extracting predicted fragment ion intensities that are most similar to experimental intensities.
+Once a Calibration Library has been created, it is possible to compare experimental spectra in the Calibration Library to spectra predicted by Prosit at different collision energies. In this way, the optimal Prosit collision energies can be determined for extracting predicted fragment ion intensities that are most similar to experimental intensities. 
+
+## Setting up parameters 
+
+Before comparing experimental spectra to predicted spectra, we need to specify some new parameters. 
+
+`predictionDb = "D:/Data_PROSIT/Libraries/Yeast/210710/SQLITE/yeast_prosit_hcd_intensity_2020_irt_2019.sqlite" # Path to Prosit prediction SQLite DB`\
+`rt = "iRT" # The type of retention time scale to use for the latter library building`\
+
+## Run _process.calibration.lib()_
+
+To run comparisons between experimental spectra and predicted spectra, we run the following function: 
+
+`process.calibration.lib(projectFolder = projectFolder,
+                         predictionDb = predictionDb,
+                         rt = rt) # Should be read from some file that was created during create.calibration.lib()` 
+ 
+
+
+
