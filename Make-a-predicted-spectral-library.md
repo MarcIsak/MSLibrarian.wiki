@@ -124,4 +124,7 @@ To run comparisons between experimental spectra and predicted spectra, we run th
 </details>
 
 After executing the function, two more files can be found in the subfolder _library_ of the project folder ("D:/demo_mslibr_yeast/library/")
+* calibration_lib.RData
+* calibration_lib.pdf
 
+![prosit_input](https://user-images.githubusercontent.com/47174270/128922243-aca65882-e48c-4bd2-8d19-52e0fae724ee.png)
