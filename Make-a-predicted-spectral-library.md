@@ -123,5 +123,5 @@ To run comparisons between experimental spectra and predicted spectra, we run th
 
 </details>
 
-
+After executing the function, two more files can be found in the subfolder _library_ of the project folder ("D:/demo_mslibr_yeast/library/")
 
