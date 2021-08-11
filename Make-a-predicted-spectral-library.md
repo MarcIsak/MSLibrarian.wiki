@@ -237,6 +237,9 @@ Once a spectral library has been created, several modified versions of that libr
 
 ## Protein group subsetting
 
+<details>
+  <summary>Click to expand!</summary>
+
 Protein group subsetting of a library can be performed in 3 different ways. Either the DIA software DIA-NN can be used to perform a first-pass search of the unmodified library, followed by the extraction of protein groups passing a FDR threshold of for example 5% (arg - **protFDR**). The protein groups passing the FDR threshold will then be used to subset the unmodified library, and the subsetted library can then be used for a second-pass search. Another  option is to subset the unmodified library, using the identified protein groups in the Calibration Library built using _MSLibrarian_. The third option is to include a character vector of protein accession numbers (Uniprot) to directly filter the library. This approach could be beneficial to 
 
 To perform protein group subsetting with DIA-NN, we define the following parameters: 
@@ -278,5 +281,6 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 
 </details>
 
+</details>
 
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
