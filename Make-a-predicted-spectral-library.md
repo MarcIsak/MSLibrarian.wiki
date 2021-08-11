@@ -146,6 +146,7 @@ To create the spectral library we run the following MSLibrarian function:
 <details>
   <summary>Click to see console output!</summary>
 
+
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Found mzXML file(s) in D:/demo_mslibr_yeast/dia"\
 [1] "Using MS file: D:/demo_mslibr_yeast/dia/CK_P2005_306.mzXML"\
@@ -229,3 +230,4 @@ To create the spectral library we run the following MSLibrarian function:
 After running the function, a predicted spectral library can be found in the subfolder `library` of the project folder ("D:/demo_mslibr_yeast/library/). Since we did not define an output name (can be set with the argument _outputLib_), an output name is generated automatically for us. The library name contains information about the date and time for its creation, but also information on the strategy for selecting fragment ion intensities (ceMode = length_charge by default) and the algoritm for prediction of iRT values (_irt_prosit). 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128991307-91ceada9-15d5-457d-819e-acf7e9b7c069.png)
+
