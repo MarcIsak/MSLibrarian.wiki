@@ -372,4 +372,5 @@ To create a transition-subsetted library we run:
 </details>
 
 </details>
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
