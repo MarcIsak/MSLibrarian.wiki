@@ -214,6 +214,6 @@ To create the spectral library we run the following MSLibrarian function:
 
 </details>
 
-After running the function, a predicted spectral library can be found in the subfolder `library` f the project folder ("D:/demo_mslibr_yeast/library/)
+After running the function, a predicted spectral library can be found in the subfolder `library` of the project folder ("D:/demo_mslibr_yeast/library/)
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128991307-91ceada9-15d5-457d-819e-acf7e9b7c069.png)
