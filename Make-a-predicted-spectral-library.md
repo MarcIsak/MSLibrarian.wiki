@@ -241,7 +241,13 @@ Protein group subsetting of a library can be performed in 3 different ways. Eith
 
 To perform protein group subsetting with DIA-NN, we define the following parameters: 
 
-`inputLib = "D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"`\
-`mods = c("protein")`\
-`protMod = "diann"`\
-`protFdr = 0.01`
+`inputLib = "D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv" # input spectral library`\ 
+`mods = c("protein") # Modifies the library on the protein group level`\
+`protMod = "diann" # Type of protein modification. `\
+`protFdr = 0.01 # Protein group FDR  to use to subset the input library`\ 
+`diannPath = "C:/Program Files/DIA-NN_1.8/DiaNN.exe"`
+
+
+
+
+Type `?mod.spectral.lib` to read the documentation on the functions
