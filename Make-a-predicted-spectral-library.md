@@ -131,4 +131,15 @@ After executing the function, two more files can be found in the subfolder _libr
 
 # Create the predicted spectral library
 
-Since the optimal collision energies have been determined for extracting predicted fragment ion intensities, we can build a predicted spectral library. All fragment ion intensities 
+Since the optimal collision energies have been determined for extracting predicted fragment ion intensities, we can build a predicted spectral library. The library in this case will have both fragment ion intensities and iRT values predicted by Prosit.
+
+To run create the library, we only need to specify one new parameter:  
+
+`format = "openswath" # Spectral library output format`
+
+To create the spectral library we run the following MSLibrarian function: 
+
+`create.spectral.lib(projectFolder = projectFolder, 
+                    fasta = fasta, 
+                    format = "openswath")`
+
