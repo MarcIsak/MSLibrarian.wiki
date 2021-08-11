@@ -176,7 +176,7 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Adding matched precursors to slot PredLib@PrositLib..."\
 [1] "All precursors match!"\
 [1] "Adding Uniprot Ids..."\
-[1] "Peptide lenght and charge optimized CE selected..."\
+[1] "Peptide length and charge optimized CE selected..."\
 [1] "Importing MS/MS data from database..."\
 [1] "Get indices for precursors with 7, 16 AA and a charge of 2 in Prosit DB"\
 [1] "Selecting relative intensities predicted with a CE = 28"\
@@ -239,4 +239,6 @@ Once a spectral library has been created, several modified versions of that libr
 
 Protein group subsetting of a library can be performed in 3 different ways. Either the DIA software DIA-NN can be used to perform a first-pass search of the unmodified library, followed by the extraction of protein groups passing a FDR threshold of for example 5% (arg - **protFDR**). The protein groups passing the FDR threshold will then be used to subset the unmodified library, and the subsetted library can then be used for a second-pass search. Another  option is to subset the unmodified library, using the identified protein groups in the Calibration Library built using _MSLibrarian_. The third option is to include a character vector of protein accession numbers (Uniprot) to directly filter the library. This approach could be beneficial to 
 
-T   
+To perform protein group subsetting with DIA-NN, we define the following parameters: 
+
+``
