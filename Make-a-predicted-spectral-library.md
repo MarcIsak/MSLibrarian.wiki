@@ -261,7 +261,7 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
                  diannPath = diannPath)`
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to see the function output log!</summary>
 
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
@@ -280,6 +280,15 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 [1] "Library written to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_protein_filter_diann_0.01.tsv"
 
 </details>
+
+</details>
+
+## Peptide subsetting
+
+<details>
+  <summary>Click to expand!</summary>
+
+The `mod.spectral.lib()` function allows for modifying a library on the peptide level. To perform this task, MSLibrarian uses the PREGO algorithm to select the top N high responding peptides for each protein group. For instance, if number of high responding peptides is set to 20, the library will be filtered to only contain a maximum 20 peptides (irregardless of charge) per protein group. The aim of such a filter is to only keep the peptides (precursors) which are most likely to be detected by the mass spectrometer. 
 
 </details>
 
