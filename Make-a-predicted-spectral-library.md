@@ -241,4 +241,6 @@ Protein group subsetting of a library can be performed in 3 different ways. Eith
 
 To perform protein group subsetting with DIA-NN, we define the following parameters: 
 
-``
+`inputLib = "D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"`\
+`mods = c("protein")`\
+`protMod = "diann"`
