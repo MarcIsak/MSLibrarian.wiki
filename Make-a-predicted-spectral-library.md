@@ -44,10 +44,10 @@ you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv")
 
 # Process the Calibration Library
 
+Once a Calibration Library has been created, it is possible to compare experimental spectra in the Calibration Library to spectra predicted by Prosit at different collision energies. In this way, the optimal Prosit collision energies can be determined for extracting predicted fragment ion intensities that are most similar to experimental intensities. 
+
 <details>
   <summary>Click to expand!</summary>
-
-Once a Calibration Library has been created, it is possible to compare experimental spectra in the Calibration Library to spectra predicted by Prosit at different collision energies. In this way, the optimal Prosit collision energies can be determined for extracting predicted fragment ion intensities that are most similar to experimental intensities. 
 
 ## Setting up parameters 
 
