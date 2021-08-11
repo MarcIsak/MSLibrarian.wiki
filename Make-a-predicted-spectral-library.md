@@ -257,6 +257,9 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
                  protFdr = protFdr,
                  diannPath = diannPath)`
 
+<details>
+  <summary>Click to expand!</summary>
+
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
 [1] "Applying protein ID subsetting..."\
@@ -273,7 +276,7 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 |=========================================================================================================================================| 100% 944 MB\
 [1] "Library written to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_protein_filter_diann_0.01.tsv"
 
-
+</details>
 
 
 Type `?mod.spectral.lib` to read the documentation on the functions
