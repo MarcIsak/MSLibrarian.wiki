@@ -138,6 +138,9 @@ After executing the function, two more files can be found in the subfolder _libr
 
 Since the optimal collision energies have been determined for extracting predicted fragment ion intensities, we can build a predicted spectral library. The library in this case will have both fragment ion intensities and iRT values predicted by Prosit.
 
+<details>
+  <summary>Click to expand!</summary>
+
 To run create the library, we only need to specify one new parameter:  
 
 `format = "openswath" # Spectral library output format`
@@ -235,6 +238,8 @@ To create the spectral library we run the following MSLibrarian function:
 After running the function, a predicted spectral library can be found in the subfolder `library` of the project folder ("D:/demo_mslibr_yeast/library/). Since we did not define an output name (can be set with the argument _outputLib_), an output name is generated automatically for us. The library name contains information about the date and time for its creation, but also information on the strategy for selecting fragment ion intensities (**ceMode** = **length_charge** by default) and the algoritm for prediction of iRT values (**_irt_prosit**). 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128991307-91ceada9-15d5-457d-819e-acf7e9b7c069.png)
+
+</details>
 
 # Make modified libraries with _mod.spectral.lib()_
 
