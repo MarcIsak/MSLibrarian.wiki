@@ -340,6 +340,32 @@ In this example, we will set the following parameters to perform transition filt
 
 To create a transition-subsetted library we run: 
 
+`mod.spectral.lib(projectFolder = projectFolder,
+                 inputLib = inputLib, 
+                 mods = mods,
+                 topTrans = topTrans,
+                 cutoffTrans = cutoffTrans,
+                 minTrans = minTrans)`
 
+<details>
+  <summary>Expand to see function output log!</summary>
+
+[1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"
+[1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"
+[1] "Applying transition filtering..."
+[1] "Importing OpenSwath library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"
+|=========================================================================================================================================| 100% 944 MB
+[1] "Found 228491 precursors and 5799831 transitions in the input library..."
+[1] "Selecting top 14 most intense transitions for each precursor..."
+[1] "Performing transition filtering on: 180543 entries ( 79.02 % )"
+[1] "Library now contains: 3089857 transitions ( 53.27% of initial library )"
+[1] "Removes transitions with a relative intensity < 0.01"
+[1] "Filtered library contains: 2968145 transitions ( 51.18% of initial library )"
+[1] "Removing all transitions for precursors having less than 6 transitions."
+[1] "Library now contains: 2968116 transitions ( 51.18% of initial library )"
+|=========================================================================================================================================| 100% 944 MB
+[1] "Writing library to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_topN_14_cutoff_0.01_trans_6.tsv"
+
+</details>
 
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
