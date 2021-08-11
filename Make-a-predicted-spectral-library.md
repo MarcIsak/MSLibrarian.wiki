@@ -373,4 +373,8 @@ To create a transition-subsetted library we run:
 
 </details>
 
+## Retention time replacement
+
+By default, all predicted spectral libraries have iRT values predicted by Prosit. One problem with these predicted iRT values is that they have not been calibrated with the user data. 
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
