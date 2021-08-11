@@ -305,7 +305,7 @@ Then we execute the `mod.spectral.lib` function:
                  topPept = topPept)`
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to see function output log!</summary>
 
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
