@@ -329,6 +329,9 @@ Then we execute the `mod.spectral.lib` function:
 
 ## Transition subsetting
 
+<details>
+  <summary>Click to expand!</summary>
+
 Predicted libraries may contain many transitions with relative intensities close to zero. There may also be targets/precursors in the library that has very few  transitions which makes MS2-based quantification difficult.  With the function`mod.spectral.lib()` it is possible to apply different transition filters to subset a library. 
 
 In this example, we will set the following parameters to perform transition filtering:
@@ -368,4 +371,5 @@ To create a transition-subsetted library we run:
 
 </details>
 
+</details>
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
