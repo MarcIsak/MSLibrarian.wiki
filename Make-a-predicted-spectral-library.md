@@ -234,3 +234,7 @@ After running the function, a predicted spectral library can be found in the sub
 # Make modified libraries with _mod.spectral.lib()_
 
 Once a spectral library has been created, several modified versions of that library can be created. In this section, we will go through how to create  spectral libraries that have been subsetted on the protein group level and the transition level.  
+
+## Protein group subsetting
+
+Protein group subsetting of a library can be performed in 3 different ways. Either the DIA software DIA-NN can be used to 
