@@ -44,6 +44,9 @@ you created ("D:/demo_mslibr_yeast/library/calibration_lib.tsv")
 
 # Process the Calibration Library
 
+<details>
+  <summary>Click to expand!</summary>
+
 Once a Calibration Library has been created, it is possible to compare experimental spectra in the Calibration Library to spectra predicted by Prosit at different collision energies. In this way, the optimal Prosit collision energies can be determined for extracting predicted fragment ion intensities that are most similar to experimental intensities. 
 
 ## Setting up parameters 
@@ -128,6 +131,8 @@ After executing the function, two more files can be found in the subfolder _libr
 * calibration_lib.pdf --> Plot showing the optimal collision energies, dot products and distributions for precursors of different lengths and charges 
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128922243-aca65882-e48c-4bd2-8d19-52e0fae724ee.png)
+
+</details>
 
 # Create the predicted spectral library
 
