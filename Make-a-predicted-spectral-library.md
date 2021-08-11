@@ -4,7 +4,7 @@ In this wiki, we will use MSLibrarian to create a predicted spectral library. Fo
 
 # Create a Calibration Library
 
-As a first step, we begin by creating a Calibration Library. This library will be used to extract predicted fragment ion intensities and calibrate iRT predictions. In this way, a predicted spectral library that reflects the experimental setting can be created.
+First, we begin by creating a Calibration Library that will be used to extract optimal predicted fragment ion intensities and calibrate iRT predictions. 
 
 <details>
   <summary>Click to expand!</summary>
