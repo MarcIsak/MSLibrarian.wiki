@@ -231,3 +231,6 @@ After running the function, a predicted spectral library can be found in the sub
 
 ![prosit_input](https://user-images.githubusercontent.com/47174270/128991307-91ceada9-15d5-457d-819e-acf7e9b7c069.png)
 
+# Make modified libraries with _mod.spectral.lib()_
+
+Once a spectral library has been created, several modified versions of that library can be created. In this section, we will go through how to create  spectral libraries that have been subsetted on the protein group level and the transition level.  
