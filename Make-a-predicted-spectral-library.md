@@ -149,7 +149,7 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Found mzXML file(s) in D:/demo_mslibr_yeast/dia"\
 [1] "Using MS file: D:/demo_mslibr_yeast/dia/CK_P2005_306.mzXML"\
-[1] "No output library file specified! Generating default: D:/demo_mslibr_yeast/library/Aug_11_09_39_30_2021_mslibrarian_ce_length_only_irt_prosit"\
+[1] "No output library file specified! Generating default: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit"\
 [1] "Importing FASTA database: D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta..."\
 [1] "Database contains: 6750 proteins..."\
 [1] "Adding protein data to slot: Proteins of the MSLibrarian object..."\
@@ -165,9 +165,9 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Creating precursor data..."\
 [1] "Removing duplicated sequences..."\
 [1] "Calculating m/z values..."\
+[1] "Number of unique precursors: 267550"\
 [1] "Database matching enabled..."\
 [1] "Adding prediction indices..."\
-[1] "Number of unique precursors: 267550"\
 [1] "Number of unique predictable precursors: 267550 (100% )"\
 [1] "Number of unique predictable precursors within M/Z range (350.011047363281 - 1649.95153808594): 228491"\
 [1] "Connecting to Prosit database"\
@@ -175,25 +175,37 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Adding matched precursors to slot PredLib@PrositLib..."\
 [1] "All precursors match!"\
 [1] "Adding Uniprot Ids..."\
-[1] "Peptide lenght optimized CE selected..."\
+[1] "Peptide lenght and charge optimized CE selected..."\
 [1] "Importing MS/MS data from database..."\
-[1] "Get indices for precursors with 7, 26 AA in Prosit DB"\
+[1] "Get indices for precursors with 7, 16 AA and a charge of 2 in Prosit DB"\
 [1] "Selecting relative intensities predicted with a CE = 28"\
 [1] "Subprocess completed!"\
-[1] "Get indices for precursors with 8, 20, 28, 29 AA in Prosit DB"\
-[1] "Selecting relative intensities predicted with a CE = 29"\
-[1] "Subprocess completed!"\
-[1] "Get indices for precursors with 9, 10, 12, 15, 16, 18, 22 AA in Prosit DB"\
-[1] "Selecting relative intensities predicted with a CE = 31"\
-[1] "Subprocess completed!"\
-[1] "Get indices for precursors with 11, 13, 14, 19, 21, 23, 24, 25, 27 AA in Prosit DB"\
+[1] "Get indices for precursors with 8, 9, 11, 12 AA and a charge of 2 in Prosit DB"\
 [1] "Selecting relative intensities predicted with a CE = 30"\
 [1] "Subprocess completed!"\
-[1] "Get indices for precursors with 17 AA in Prosit DB"\
+[1] "Get indices for precursors with 10 AA and a charge of 2 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 31"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 13, 14, 15, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 AA and a charge of 2 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 29"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 18 AA and a charge of 2 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 27"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 8, 9, 10 AA and a charge of 3 in Prosit DB"\
 [1] "Selecting relative intensities predicted with a CE = 32"\
 [1] "Subprocess completed!"\
-[1] "Get indices for precursors with 30 AA in Prosit DB"\
-[1] "Selecting relative intensities predicted with a CE = 25"\
+[1] "Get indices for precursors with 11 AA and a charge of 3 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 34"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 12, 17, 18 AA and a charge of 3 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 33"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 13, 14, 15, 16 AA and a charge of 3 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 35"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 AA and a charge of 3 in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 30"\
 [1] "Subprocess completed!"\
 [1] "Getting MS/MS indices for matched precursors..."\
 [1] "Adding MS/MS data for matched precursors to slot PredLib@PrositLib..."\
@@ -210,7 +222,7 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Adding the UniprotId column to the openswath library..."\
 [1] "Adding fragment ion data to the openswath library..."\
 [1] "Adding OpenSwath Grouping Columns to TSV Library..."\
-[1] "Writing batch 1/1 to D:/demo_mslibr_yeast/library/Aug_11_09_39_30_2021_mslibrarian_ce_length_only_irt_prosit.tsv"\
+[1] "Writing batch 1/1 to D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"
 
 </details>
 
