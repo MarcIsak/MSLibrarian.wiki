@@ -325,4 +325,6 @@ Then we execute the `mod.spectral.lib` function:
 
 </details>
 
+## Transition subsetting
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
