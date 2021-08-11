@@ -213,3 +213,6 @@ To create the spectral library we run the following MSLibrarian function:
 [1] "Writing batch 1/1 to D:/demo_mslibr_yeast/library/Aug_11_09_39_30_2021_mslibrarian_ce_length_only_irt_prosit.tsv"\
 
 </details>
+
+After running the function, a predicted spectral library can be found in the subfolder `library` f the project folder ("D:/demo_mslibr_yeast/library/)
+
