@@ -281,6 +281,8 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 
 </details>
 
+**Show the folder with the new library**
+
 </details>
 
 ## Peptide subsetting
