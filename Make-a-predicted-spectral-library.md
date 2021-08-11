@@ -333,9 +333,13 @@ Predicted libraries may contain many transitions with relative intensities close
 
 In this example, we will set the following parameters to perform transition filtering:
 
-`mods = c("transitions") # Modify spectral library on transition level`\
+`mods = c("transition") # Modify spectral library on transition level`\
 `topTrans = 14 # Maximum 14 transitions per library target/precursor`\
 `cutoffTrans = 0.01 # Minimum relative intensity for a transition`\
-`minTrans = 6 # Minimum transitions that a library target/precursor must have
+`minTrans = 6 # Minimum transitions that a library target/precursor must have`
+
+To create a transition-subsetted library we run: 
+
+
 
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
