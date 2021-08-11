@@ -279,4 +279,4 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 </details>
 
 
-Type `?mod.spectral.lib` to read the documentation on the functions
+Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
