@@ -143,3 +143,73 @@ To create the spectral library we run the following MSLibrarian function:
                     fasta = fasta, 
                     format = "openswath")`
 
+<details>
+  <summary>Click to see console output!</summary>
+
+[1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
+[1] "Found mzXML file(s) in D:/demo_mslibr_yeast/dia"\
+[1] "Using MS file: D:/demo_mslibr_yeast/dia/CK_P2005_306.mzXML"\
+[1] "No output library file specified! Generating default: D:/demo_mslibr_yeast/library/Aug_11_09_39_30_2021_mslibrarian_ce_length_only_irt_prosit"\
+[1] "Importing FASTA database: D:/Databases/Uniprot_Swissport_Yeast_210710/Canonical_Isoforms/uniprot_swissprot_yeast.fasta..."\
+[1] "Database contains: 6750 proteins..."\
+[1] "Adding protein data to slot: Proteins of the MSLibrarian object..."\
+[1] "Assuming all Cysteines are Carbamidomethylated"\
+[1] "In-silico digestion of proteins into peptides using trypsin"\
+[1] "Calculating masses..."\
+[1] "Done!"\
+[1] "Connecting to SQLite database with Prosit predictions..."\
+[1] "Mapping precursors from database..."\
+[1] "Found a DB match for 142810 queried precursors (out of 142810) with a charge = 2"\
+[1] "Found a DB match for 142810 queried precursors (out of 142810) with a charge = 3"\
+[1] "Finding duplicated peptides..."\
+[1] "Creating precursor data..."\
+[1] "Removing duplicated sequences..."\
+[1] "Calculating m/z values..."\
+[1] "Database matching enabled..."\
+[1] "Adding prediction indices..."\
+[1] "Number of unique precursors: 267550"\
+[1] "Number of unique predictable precursors: 267550 (100% )"\
+[1] "Number of unique predictable precursors within M/Z range (350.011047363281 - 1649.95153808594): 228491"\
+[1] "Connecting to Prosit database"\
+[1] "Importing precursor data from Prosit database..."\
+[1] "Adding matched precursors to slot PredLib@PrositLib..."\
+[1] "All precursors match!"\
+[1] "Adding Uniprot Ids..."\
+[1] "Peptide lenght optimized CE selected..."\
+[1] "Importing MS/MS data from database..."\
+[1] "Get indices for precursors with 7, 26 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 28"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 8, 20, 28, 29 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 29"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 9, 10, 12, 15, 16, 18, 22 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 31"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 11, 13, 14, 19, 21, 23, 24, 25, 27 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 30"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 17 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 32"\
+[1] "Subprocess completed!"\
+[1] "Get indices for precursors with 30 AA in Prosit DB"\
+[1] "Selecting relative intensities predicted with a CE = 25"\
+[1] "Subprocess completed!"\
+[1] "Getting MS/MS indices for matched precursors..."\
+[1] "Adding MS/MS data for matched precursors to slot PredLib@PrositLib..."\
+[1] "Removing intensities equal to zero..."\
+[1] "Re-indexing of MS/MS indices..."\
+[1] "Processing completed!"\
+[1] "OpenSwath format selected..."\
+[1] "Setting batchSize to 228491"\
+[1] "Adding the PrecursorMz column to the openswath library..."\
+[1] "Adding the PrecursorCharge column to the openswath library..."\
+[1] "Adding the NormalizedRetentionTime column to the openswath library..."\
+[1] "Adding the PeptideSequence column to the openswath library..."\
+[1] "Adding the ModifiedPeptideSequence column to the openswath library..."\
+[1] "Adding the UniprotId column to the openswath library..."\
+[1] "Adding fragment ion data to the openswath library..."\
+[1] "Adding OpenSwath Grouping Columns to TSV Library..."\
+[1] "Writing batch 1/1 to D:/demo_mslibr_yeast/library/Aug_11_09_39_30_2021_mslibrarian_ce_length_only_irt_prosit.tsv"\
+
+</details>
