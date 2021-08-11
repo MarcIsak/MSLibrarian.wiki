@@ -295,7 +295,7 @@ The `mod.spectral.lib()` function allows for modifying a library on the peptide 
 To run the peptide subsetting of MSLibrarian, we will define the following parameters: 
 
 `inputLib = "D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_protein_filter_diann_0.01.tsv"`\
-`topPept = 20`
+`topPept = 20`\
 `mods = c("peptide")`
 
 </details>
