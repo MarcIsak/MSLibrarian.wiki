@@ -247,7 +247,15 @@ To perform protein group subsetting with DIA-NN, we define the following paramet
 `protFdr = 0.01 # Protein group FDR  to use to subset the input library`\
 `diannPath = "C:/Program Files/DIA-NN_1.8/DiaNN.exe"`
 
+To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 
+`mod.spectral.lib(projectFolder = projectFolder,
+                 inputLib = inputLib,
+                 diaFiles = diaFiles, 
+                 mods = mods, 
+                 protMod = protMod, 
+                 protFdr = protFdr,
+                 diannPath = diannPath)`
 
 
 Type `?mod.spectral.lib` to read the documentation on the functions
