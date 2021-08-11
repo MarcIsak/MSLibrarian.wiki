@@ -233,7 +233,7 @@ After running the function, a predicted spectral library can be found in the sub
 
 # Make modified libraries with _mod.spectral.lib()_
 
-Once a spectral library has been created, several modified versions of that library can be created. In this section, we will go through how to create  spectral libraries that have been subsetted on the protein group level and the transition level.  
+Once a spectral library has been created, several modified versions of that library can be created. In this section, we will go through how to create  spectral libraries that have been subsetted on the protein group level, peptide level and transition level. Finally, we will see how retention times can be changed from Prosit iRT to DeepLC iRT. 
 
 ## Protein group subsetting
 
