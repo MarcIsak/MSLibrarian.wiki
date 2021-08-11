@@ -329,4 +329,13 @@ Then we execute the `mod.spectral.lib` function:
 
 ## Transition subsetting
 
+Predicted libraries may contain many transitions with relative intensities close to zero. There may also be targets/precursors in the library that has very few  transitions which makes MS2-based quantification difficult.  With the function`mod.spectral.lib()` it is possible to apply different transition filters to subset a library. 
+
+In this example, we will set the following parameters to perform transition filtering:
+
+`mods = c("transitions") # Modify spectral library on transition level`\
+`topTrans = 14 # Maximum 14 transitions per library target/precursor`\
+`cutoffTrans = 0.01 # Minimum relative intensity for a transition`\
+`minTrans = 6 # Minimum transitions that a library target/precursor must have
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
