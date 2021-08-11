@@ -244,3 +244,4 @@ To perform protein group subsetting with DIA-NN, we define the following paramet
 `inputLib = "D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"`\
 `mods = c("protein")`\
 `protMod = "diann"`
+`protFdr = 0.01`
