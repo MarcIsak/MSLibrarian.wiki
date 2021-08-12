@@ -1,6 +1,6 @@
 # Brief background
 
-In this wiki, we will use MSLibrarian to create a predicted spectral library. For demonstration purposes, the spectral library will be created to analyse DIA runs Yeast samples (_Saccharomyces cerevisiae_). 
+In this wiki, we will use MSLibrarian to create a predicted spectral library. For demonstration purposes, the spectral library will be created to analyse DIA runs of Yeast samples (_Saccharomyces cerevisiae_). 
 
 # Create a Calibration Library
 
