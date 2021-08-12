@@ -399,8 +399,8 @@ Then we simply run  `MSLibrarian::mod.spectral.lib()`:
 `mod.spectral.lib(projectFolder = projectFolder,
                   inputLib = inputLib, 
                   mods = mods)`
-
- A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between
+<details>
+  </summary>Click to expand!<summary>
 
 [1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
 [1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
@@ -427,6 +427,10 @@ Saving 7 x 7 in image\
 |=========================================================================================================================================| 100% 944 MB\
 [1] "Replacing library retention times with DeepLC predicted retention times..."\
 [1] "Writing new library to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_rt_deeplc_0.25.tsv"
+
+</details>
+
+ A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between
 
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
 
