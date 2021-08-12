@@ -391,6 +391,8 @@ To replace retention times in a library, there is only one parameter that needs 
 
 `mods = c("rt")`
 
+Then we simply run  `MSLibrarian::mod.spectral.lib()`: 
+
 `mod.spectral.lib(projectFolder = projectFolder,
                   inputLib = inputLib, 
                   mods = mods)`
