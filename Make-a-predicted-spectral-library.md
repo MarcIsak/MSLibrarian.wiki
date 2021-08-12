@@ -402,6 +402,32 @@ Then we simply run  `MSLibrarian::mod.spectral.lib()`:
 
  A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between
 
+[1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
+[1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
+[1] "Replacement of retention times enabled..."\
+[1] "Importing calibration library: D:/demo_mslibr_yeast/library/calibration_lib.RData"\
+[1] "Output folder set to: D:/demo_mslibr_yeast/library"\
+[1] "Writing filtered output library to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_rt_deeplc_0.25.tsv"\
+[1] "Creating results folder: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_deeplc_0.25"\
+[1] "Importing OpenSwath library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
+|=========================================================================================================================================| 100% 944 MB\
+[1] "Found: 228491 precursors in the input library..."\
+[1] "Importing the calibration library..."\
+[1] "Sampling 3886 peptide sequences ( 25 % ) with known retention times to use for calibration of DeepLC predictions..."\
+[1] "Writes csv file for prediction of retention times for library peptides"\
+[1] "Writes csv file for prediction of retention times for benchmark peptides"\
+[1] "Writes csv file for calibration of the retention time predictions"\
+[1] "Searching for DeepLC GUI installation...this may take a few seconds..."\
+[1] "Found DeepLC GUI installation..."\
+---DeepLC log---\
+[1] "Loading DeepLC results in folder: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_deeplc_0.25"\
+[1] "Saving retention time benchmark plot to D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_deeplc_0.25/bench.pdf"\
+Saving 7 x 7 in image\
+[1] "Importing OpenSwath library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
+|=========================================================================================================================================| 100% 944 MB\
+[1] "Replacing library retention times with DeepLC predicted retention times..."\
+[1] "Writing new library to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_rt_deeplc_0.25.tsv"
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
 
 </details>
