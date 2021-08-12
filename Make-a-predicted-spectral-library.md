@@ -391,6 +391,9 @@ To replace retention times in a library, there is only one parameter that needs 
 
 `mods = c("rt")`
 
+`mod.spectral.lib(projectFolder = projectFolder,
+                  inputLib = inputLib, 
+                  mods = mods)`
 
  A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between
 
