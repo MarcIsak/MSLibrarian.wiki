@@ -385,6 +385,9 @@ To create a transition-subsetted library we run:
 
 ## Retention time replacement
 
+<details>
+  <summary>Click to expand!</summary>
+
 MSLibrarian allows for the replacement of retention times in a library from the default Prosit iRT to either DeepLC iRT or DeepLC RT values in minutes. A benefit of using DeepLC over Prosit, is the ability to calibrate the retention time predictions with peptides of known retention times, which may increase the prediction accuracy. When carrying out retention time replacement with MSLibrarian, a small proportion of peptides of known retention times will be extracted from the **Calibration Library** that is created in the beginning. These peptides are then used to calibrate DeepLC predictions of either iRT or RT values for each target in the library.
 
 To replace retention times in a library, there is only one parameter that needs to be specified. 
@@ -400,3 +403,5 @@ Then we simply run  `MSLibrarian::mod.spectral.lib()`:
  A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between
 
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
+
+</details>
