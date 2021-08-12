@@ -433,6 +433,8 @@ Saving 7 x 7 in image\
 
 A new library with replaced retention times is then outputted. Apart from the library, a figure is outputted which shows the correlation between experimental iRTs for all targets in the **Calibration Library** and the corresponding DeepLC-predicted iRT values. 
 
+![image](https://user-images.githubusercontent.com/47174270/129163874-ecab04d5-c46f-4f4d-a738-761dc2cc86f8.png)
+
 Type `?mod.spectral.lib` in the R Console to read the documentation on the `mod.spectral.lib`
 
 </details>
