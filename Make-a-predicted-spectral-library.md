@@ -295,48 +295,6 @@ To subset the library on protein level, run `MSLibrarian::mod.spectral.lib()`:
 
 </details>
 
-## Peptide subsetting
-
-<details>
-  <summary>Click to expand!</summary>
-
-The `mod.spectral.lib()` function allows for modifying a library on the peptide level. To perform this task, MSLibrarian uses the PREGO algorithm to select the top N high responding peptides for each protein group. For instance, if number of high responding peptides is set to 20, the library will be filtered to only contain a maximum 20 peptides (irregardless of charge) per protein group. The aim of such a filter is to only keep the peptides (precursors) which are most likely to be detected by the mass spectrometer. 
-
-To run the peptide subsetting of MSLibrarian, we will define the following new parameters: 
-
-`topPept = 20 # Top number of high-responding peptides to select for each protein group in the library`\
-`mods = c("peptide") # Modifies the library on the peptide level `
-
-Then we execute the `mod.spectral.lib` function:
-
-`mod.spectral.lib(projectFolder = projectFolder,
-                 inputLib = inputLib, 
-                 mods = mods, 
-                 topPept = topPept)`
-
-<details>
-  <summary>Click to see function output log!</summary>
-
-[1] "Found the library file: D:/demo_mslibr_yeast/library/calibration_lib.RData in project folder: D:/demo_mslibr_yeast"\
-[1] "Input spectral library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
-[1] "Applying peptide subsetting..."\
-[1] "Searching for PREGO executable (classify.exe)"\
-[1] "Found PREGO executable: classify.exe..."\
-[1] "Importing OpenSwath library: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit.tsv"\
-|=========================================================================================================================================| 100% 944 MB\
-[1] "Extracting precursors..."\
-[1] "Number of precursors in library: 228491"\
-[1] "Running PREGO to rank high responding peptides..."\
-[1] "Retrieving results..."\
-[1] "Selecting top 20 high responding peptides for each protein group"\
-[1] "Number of precursors in library after filtering: 167504"\
-[1] "Writing filtered library to: D:/demo_mslibr_yeast/library/Aug_11_10_20_32_2021_mslibrarian_ce_length_charge_irt_prosit_prego_top_20.tsv"\
-|=========================================================================================================================================| 100% 944 MB\
-
-</details>
-
-</details>
-
 ## Transition subsetting
 
 <details>
