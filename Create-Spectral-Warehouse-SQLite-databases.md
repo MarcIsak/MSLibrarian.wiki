@@ -133,7 +133,7 @@ If the job is completed, there should be a message on the next page saying: Your
 <details>
   <summary>Click to expand!</summary>
 
-Once all submitted prediction jobs are completed, it is possible to create the prediction SQLite database. First, we
+Once all submitted prediction jobs are completed, it is possible to create the SQLite database. First, we
 will define some parameters: 
 
 `prediction_folder = "D:/Data_PROSIT/Libraries/Fruitfly/210806/" # The SQLite subfolder with the SQLite database (*.sqlite) will be added to this folder`\
