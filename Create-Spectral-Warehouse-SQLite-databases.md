@@ -128,7 +128,7 @@ If the job is completed, there should be a message on the next page saying: Your
 
 </details>
 
-# Create a Prosit prediction SQLite database
+# Create the SQLite database
 
 <details>
   <summary>Click to expand!</summary>
